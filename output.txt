@@ -1,0 +1,10 @@
+API key loaded successfully
+Model: gemini-3.1-flash-lite
+Answer: Overfitting happens when a machine learning model learns the "noise" or random details of its training data rather than the actual patterns. As a result, the model performs perfectly on the data it has seen but fails to make accurate predictions on new, unseen information.
+
+**Everyday example:** Think of a student who memorizes every practice exam question word-for-word instead of learning the actual concepts; they will score 100% on that specific test, but they will fail a new exam because they don't understand the underlying material.
+
+Input tokens:  28
+Output tokens: 111
+Total tokens:  139
+Estimated cost: $0.000173  (about $0.17 per 1,000 calls)
